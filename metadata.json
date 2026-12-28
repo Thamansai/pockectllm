@@ -1,0 +1,6 @@
+{
+  "name": "PocketLM",
+  "description": "On-device mobile LM Studio to download, run, chat with, and serve quantized GGUF models locally over an OpenAI-compatible HTTP API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
